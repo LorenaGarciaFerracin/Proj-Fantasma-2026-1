@@ -14,7 +14,7 @@ source("rdocs/source/packages.R")
 
 # ---------------------------------------------------------------------------- #
 # ############################## README ###################################### #
-# Consultor, favor utilizar este arquivo .R para realizar TODAS as análises
+# Consultor, favor utilizar este arquivo .R para realizar as análises
 # alocadas a você neste projeto pelo gerente responsável, salvo instrução 
 # explícita do gerente para mudança.
 #
